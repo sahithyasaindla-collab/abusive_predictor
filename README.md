@@ -60,7 +60,7 @@ abusive_predictor/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sahithyasain dla-collab/abusive_predictor.git
 ```
 
 2. Navigate to the project folder:
