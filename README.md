@@ -92,4 +92,12 @@ python app.py
 
 ## Author
 
-B.Tech Computer Science Engineering (AI & ML) Student
+## Author
+
+**Sahithya Saindla**
+
+B.Tech Computer Science Engineering
+(AI & ML) Student
+
+- GitHub: https://github.com/Sahithya Saindla
+- LinkedIn: https://www.linkedin.com/in/sahithya-saindla-6b687a410
