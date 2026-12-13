@@ -1,0 +1,100 @@
+idiot : person, individual, friend
+stupid : unwise, mistaken, not correct
+fool : person, individual
+dumb : quiet, silent
+jerk : person, individual
+loser : try again, stay positive
+moron : person, individual
+creep : person, individual
+nasty : unpleasant, rude
+rude : impolite, disrespectful
+selfish : self-centered, think of others
+arrogant : confident, humble
+annoying : disturbing, irritating
+liar : be honest, truthful person
+fake : genuine, real
+coward : be brave, courageous
+trash : useless thing, garbage
+rubbish : nonsense, unimportant
+useless : improve yourself, try harder
+pathetic : weak, unfortunate
+ugly : unattractive, unpleasant
+mad : angry, upset
+crazy : unusual, strange
+silly : playful, funny
+childish : immature, playful
+careless : inattentive, irresponsible
+greedy : selfish, wanting too much
+rudehead : rude person, impolite person
+lazy : inactive, slow
+noisy : loud, disturbing
+weak : not strong, fragile
+annoying person : irritating person, disturbing person
+troublemaker : problematic person, mischief maker
+dishonest : untruthful, deceptive
+evil : bad, wicked
+hateful : unfriendly, hostile
+toxic : negative, harmful
+dirty : unclean, messy
+careless fool : irresponsible person, inattentive person
+arrogant fool : overconfident person, proud person
+foolish : unwise, immature
+irritating : annoying, disturbing
+brainless : foolish, thoughtless
+irresponsible : careless, unreliable
+bad person : unpleasant person, rude individual
+rude fellow : impolite person, disrespectful person
+shameless : bold, careless
+stupid guy : unwise person, mistaken person
+nonsense : meaningless talk, silly talk
+disgusting : unpleasant, revolting
+boring : dull, uninteresting
+irritating person : annoying person, disturbing person
+worthless : not useful, low value
+mad fellow : angry person, upset person
+cheap : low quality, inexpensive
+fake person : dishonest person, pretending person
+dumbhead : foolish person, unwise person
+foolish guy : unwise person, silly person
+silly fellow : playful person, funny person
+crazy person : unusual person, strange person
+rude guy : impolite person, disrespectful person
+horrible : unpleasant, terrible
+awful : very bad, unpleasant
+nasty person : rude person, unpleasant person
+bad guy : unpleasant person, rude individual
+mean : unkind, unfriendly
+cruel : harsh, unkind
+careless person : irresponsible person, inattentive person
+angry fool : angry person, upset person
+rude idiot : impolite person, disrespectful person
+annoying fellow : irritating person, disturbing person
+foolish man : unwise man, immature person
+foolish woman : unwise woman, immature person
+dirty fellow : messy person, untidy person
+lazy person : inactive person, slow worker
+stupid fellow : unwise person, mistaken person
+annoying guy : irritating person, disturbing person
+fake guy : dishonest person, pretending person
+fake girl : dishonest person, pretending person
+stupid person : unwise person, mistaken person
+careless guy : irresponsible person, inattentive person
+careless girl : irresponsible person, inattentive person
+foolish idiot : unwise person, immature person
+rude person : impolite person, disrespectful person
+arrogant guy : proud person, overconfident person
+arrogant girl : proud person, overconfident person
+nonsense fellow : silly person, meaningless talker
+trouble fellow : problematic person, troublemaker
+irritating guy : annoying person, disturbing person
+irritating girl : annoying person, disturbing person
+foolish behavior : immature behavior, unwise behavior
+stupid behavior : careless behavior, unwise behavior
+hateful person : hostile person, unfriendly person
+rude behavior : impolite behavior, disrespectful behavior
+foolish thinking : unwise thinking, immature thinking
+nonsense talk : meaningless talk, silly talk
+ugly behavior : unpleasant behavior, rude behavior
+toxic person : negative person, harmful person
+dirty behavior : messy behavior, rude behavior
+bad behavior : improper behavior, rude behavior

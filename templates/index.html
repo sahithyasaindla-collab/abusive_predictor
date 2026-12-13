@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Abusive Text Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Abusive Text Detector</h1>
+
+    <form method="POST">
+        <textarea name="text" placeholder="Enter text here..." required></textarea>
+        <button type="submit">Check Text</button>
+    </form>
+
+    {% if result %}
+        <h2>{{ result }}</h2>
+        <h3>Severity Level: {{ severity }}</h3>
+        <h4>Abuse Score: {{ score }}%</h4>
+
+        <!-- Toxicity Meter -->
+        <div class="meter">
+            <div class="meter-fill {{ meter_color }}" 
+                 style="width: {{ score if score > 5 else 5 }}%;">
+            </div>
+        </div>
+    {% endif %}
+
+    {% if text %}
+        <p class="output">{{ text | safe }}</p>
+    {% endif %}
+
+    <!-- Suggestions -->
+    {% if suggestions %}
+        <div class="suggestions">
+            <h3>Better Word Suggestions</h3>
+
+            {% for word, sug_list in suggestions.items() %}
+                <p><b>{{ word }}</b> → {{ sug_list | join(", ") }}</p>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <br>
+    <a href="/history">View History (Admin)</a>
+</div>
+
+</body>
+</html>
